@@ -39,6 +39,7 @@ class HomeActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
+        DeviceReport.send(this)
         Uploads.onChange = { showUploads() }
         Uploads.flush(this)
         showUploads()
