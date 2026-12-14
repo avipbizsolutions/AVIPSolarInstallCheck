@@ -52,7 +52,7 @@ object ReportPdf {
             val p = page ?: return
             val cv = p.canvas
             val foot = paint(8.5f, Ui.MUTED)
-            cv.drawText("AVIP Solar · AIIMS–Naubatpur New Nahar Road, Patna – 801109 · 92881 76289 · contact@avipsolar.in · avipsolar.in", M, H - 20f, foot)
+            cv.drawText("AVIP Solar · AIIMS–Naubatpur New Nahar Road, Patna – 801109 · 92881 76289 · support@avipsolar.in · avipsolar.in", M, H - 20f, foot)
             cv.drawText("Page $n", W - M - 30f, H - 20f, foot)
             doc.finishPage(p)
             page = null
